@@ -33,7 +33,7 @@ UML diagrams
 
 ## Saturday, October 1, 2016
 
-During this meeting we build the wireframes, app hierarchy, and the UML diagrams.
+During this meeting we build our wireframes, app hierarchy, and the UML diagrams.
 
 --- WireFrames
 [Image](https://drive.google.com/a/csumb.edu/file/d/0B-W7oqdnNv9EckJqSld3dnFYTXc/view?usp=sharing)
