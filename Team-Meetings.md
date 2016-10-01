@@ -31,7 +31,16 @@ UML diagrams
 ### Run Down User Examples
 [Image](https://drive.google.com/a/csumb.edu/file/d/0B0hwBNQOZBI8bHk3T0JtVGdSTDA/view?usp=sharing)
 
-
 ## Saturday, October 1, 2016
 
+During this meeting we build the wireframes, app hierarchy, and the UML diagrams.
+
+--- WireFrames
+[Image](https://drive.google.com/a/csumb.edu/file/d/0B-W7oqdnNv9EckJqSld3dnFYTXc/view?usp=sharing)
+
+--- App Hierarchy
+[Image](https://drive.google.com/a/csumb.edu/file/d/0B0hwBNQOZBI8Y2ZHc1VPOGNOLXc/view?usp=sharing) 
+
+-- UML Diagrams
+[Image](https://drive.google.com/a/csumb.edu/file/d/0B-W7oqdnNv9EckJqSld3dnFYTXc/view?usp=sharing)
 
