@@ -32,4 +32,6 @@ UML diagrams
 [Image](https://drive.google.com/a/csumb.edu/file/d/0B0hwBNQOZBI8bHk3T0JtVGdSTDA/view?usp=sharing)
 
 
-## Monday, September 26, 2016
+## Saturday, October 1, 2016
+
+
