@@ -13,7 +13,7 @@ Use Case: A Driver and Passenger can set their carpool schedule in advance and t
 * Venmo API - The Venmo API will handle user transactions 
 * Google Maps API - Road map/navigation
 * Amazon Web Services - We will utilize DynamoDB to store accounts and user-related information such as reviews given to each user, history of carpools, etc.
-* iOS (Swift) - Developing an iPhone app
+* Android Studio (Java) - Developing an android app
 * FaceBook/Gmail - Users will be able to login with their FB or Gmail
 
 ## Midpoint Milestone Goals
