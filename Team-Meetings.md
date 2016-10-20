@@ -49,8 +49,12 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 ## Saturday, October 15, 2016
 -- Design and Implemented Web Application [Link](https://github.com/justnaelin/Swoop-Core)
 
--- Implemented Integration Test for Core [Link](https://github.com/justnaelin/Swoop-Core/commits/master)
+-- Implemented Integration Tests for Core [Link](https://github.com/justnaelin/Swoop-Core/commits/master)
 
--- Code Reviews Using Phabricator for both Core and Android Repositories [Core ](https://github.com/justnaelin/Swoop-Core/tree/phabricator) [Android](https://github.com/justnaelin/Swoop-Android/tree/enable-code-reviews-track)
+-- Code Reviews Using Phabricator for both Core and Android Repositories [Core ](https://github.com/justnaelin/Swoop-Core/tree/phabricator) / [Android](https://github.com/justnaelin/Swoop-Android/tree/enable-code-reviews-track)
+
+-- Started Facebook Login implementation
 
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
+
+
