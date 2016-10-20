@@ -47,6 +47,10 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 [Image](https://drive.google.com/a/csumb.edu/file/d/0B-W7oqdnNv9EckJqSld3dnFYTXc/view?usp=sharing)
 
 ## Saturday, October 15, 2016
--- Design and Implemented up Web Application [Link](https://github.com/justnaelin/Swoop-Core)
+-- Design and Implemented Web Application [Link](https://github.com/justnaelin/Swoop-Core)
+
+-- Implemented Integration Test for Core [Link](https://github.com/justnaelin/Swoop-Core/commits/master)
+
+-- Started Code Reviews Using Phabricator for both Core and Android Repositories[Core ](https://github.com/justnaelin/Swoop-Core/tree/phabricator) [Android](https://github.com/justnaelin/Swoop-Android/tree/enable-code-reviews-track)
 
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
