@@ -55,7 +55,7 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 
 -- Started Facebook Login implementation
 
--- Implemented Create Carpool Page and accomplished a connection to the Web Application
+-- Implemented Create Carpool Page and accomplished a connection to the [Web Application](https://github.com/justnaelin/Swoop-Android/tree/web_app_connection)
 
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
 
