@@ -48,4 +48,5 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 
 ## Saturday, October 15, 2016
 -- Design and Implemented up Web Application [Link](https://github.com/justnaelin/Swoop-Core)
+
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
