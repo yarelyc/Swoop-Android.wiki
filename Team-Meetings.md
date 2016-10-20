@@ -55,6 +55,8 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 
 -- Started Facebook Login implementation
 
+-- Implemented Create Carpool Page and accomplished a connection to the Web Application
+
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
 
 
