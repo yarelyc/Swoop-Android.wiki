@@ -2,6 +2,8 @@
 
 ### Install AWS Mobile SDK for iOS
 
+NOTE: NO LONGER USING iOS
+
 * Installed Cocoapods, RVM and Ruby.
 * Cloned existing project. (All members)
 * Install AWS Mobile SDK and any dependencies
@@ -44,3 +46,7 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 -- UML Diagrams
 [Image](https://drive.google.com/a/csumb.edu/file/d/0B-W7oqdnNv9EckJqSld3dnFYTXc/view?usp=sharing)
 
+## Saturday, October 15, 2016
+-- Set up 
+-- Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
+## Saturday, October 15, 2016
