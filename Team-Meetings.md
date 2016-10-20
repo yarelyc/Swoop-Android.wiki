@@ -51,6 +51,6 @@ During this meeting we build our wireframes, app hierarchy, and the UML diagrams
 
 -- Implemented Integration Test for Core [Link](https://github.com/justnaelin/Swoop-Core/commits/master)
 
--- Started Code Reviews Using Phabricator for both Core and Android Repositories[Core ](https://github.com/justnaelin/Swoop-Core/tree/phabricator) [Android](https://github.com/justnaelin/Swoop-Android/tree/enable-code-reviews-track)
+-- Code Reviews Using Phabricator for both Core and Android Repositories [Core ](https://github.com/justnaelin/Swoop-Core/tree/phabricator) [Android](https://github.com/justnaelin/Swoop-Android/tree/enable-code-reviews-track)
 
 -- Set up Fun Retrospective [Link](http://funretro.github.io/distributed/#yp14l)
