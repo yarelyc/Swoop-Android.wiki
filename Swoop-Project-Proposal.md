@@ -1,4 +1,4 @@
-# Project Proposal (Tentative)
+# Project Proposal
 ## Description
 Peer-to-peer carpooling app where Drivers and Passengers can approve or request carpools in real-time or in advanced with the scheduling feature.
 
@@ -17,23 +17,18 @@ Use Case: A Driver and Passenger can set their carpool schedule in advance and t
 * FaceBook/Gmail - Users will be able to login with their FB or Gmail
 
 ## Midpoint Milestone Goals
-* End to end system and interactions (request and approve carpools) are built and the application is deployed using AWS
-* DB tables are set up for Accounts, history of carpools, and Reviews
-* User interaction is implemented with a focus on functionality (missing style/polish etc.) and is demonstrated to do the following 
-* Driver and Passenger can set their Destination 
-* Driver can set Fee for carpool
-* Passenger can approve Fee
-* Passenger can request carpool based on best match
-
+* End to end system
+* Application is deployed using AWS
+* DB tables are set up for Carpools and Notifications
+* User interaction is implemented with a focus on functionality and is demonstrated to do the following 
+* User can create and view their Carpools
+* Users can view global Carpools
+* Users can update the status of a Carpool (e.g. request a Carpool, approve a Carpool, or delete a Carpool)
+* Users can view Carpools near by
 
 ## Final Goals
-* Login in implemented using Facebook Login API 
-* Store information per user 
-* Database tables are capturing user level information
-* History of carpools are marked are captured in the DB
-* Reviews of Drivers and Passengers are stored in DB
-* Information stored in the database is demonstrated by showing data captured in the raw tables
-* User Profile is fully implemented 
-* Profile picture, 5-star rating (Rate my driver feature)
-* Look and feel of the UI is improved and polished to make it demo-ready  
-
+* Users can login using Facebook
+* User can receive notification when status of Carpool is changed
+* User can filter Carpools according to destination within given radius 
+* User can rate a Carpool (e.g. How was the driver? Cleanliness of car. Etc.)
+* User can view others' profile (includes picture and average rating)
