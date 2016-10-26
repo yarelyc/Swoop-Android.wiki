@@ -23,6 +23,7 @@ Use Case: A Driver and Passenger can set their carpool schedule in advance and t
 * User interaction is implemented with a focus on functionality and is demonstrated to do the following 
 * User can create and view their Carpools
 * Users can view global Carpools
+* Users can view their request Carpools
 * Users can update the status of a Carpool (e.g. request a Carpool, approve a Carpool, or delete a Carpool)
 * Users can view Carpools near by
 
