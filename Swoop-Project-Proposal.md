@@ -37,3 +37,7 @@ Use Case: A Driver and Passenger can set their carpool schedule in advance and t
 * Profile picture, 5-star rating (Rate my driver feature) (100%)
 * Look and feel of the UI is improved and polished to make it demo-ready (100%) 
 
+## Extra Features
+* View list of requested carpools (100%)
+* Carpools have geolocation (100%)
+
